@@ -1,17 +1,13 @@
 {
-  "version": "7.3.9",
+  "version": "7.3.10",
   "changelog": [
-    "New: the fullscreen listening room is free for everyone, with 9 lyric styles: Classic, Pop, Focus, Neon, Wheel, Fisheye, Chat, Code and Branches.",
-    "New for Pro: 7 more lyric styles (Constellation, Bounce, Warp, Poster, Echo, Pulse and Rain), plus the Ring, Mirror and Particles visualizers and Edge Light in the listening room.",
-    "Lyrics follow the song more closely: word-by-word timing for more songs, an allowance for Bluetooth headphone delay, and the sync you set is remembered for each song.",
-    "New: Settings, General, Performance. Choose Battery saver, Balanced (the default), Best, or Auto, which switches to Battery saver on battery below 30%.",
-    "Clipboard: clips are grouped by day, the arrow keys and Enter pick a clip from search, and a button takes you back to the newest clip.",
-    "Fixed: alerts on the closed notch no longer block clicks on the browser tabs or page below them.",
-    "Fixed: Smart Notch no longer asks to send a crash report after Windows closed it while signing out or shutting down."
-  ],
-  "highlight": {
-    "title": "Meet the listening room for everyone",
-    "text": "The fullscreen listening room is now free, with 9 lyric styles like Chat, Code and Fisheye. Pro adds 7 more, including Constellation, Rain and Pulse. Play a song, open the notch's music tab and choose Fullscreen.",
-    "image": "https://raw.githubusercontent.com/Avenger11764/Smart-notch/main/whats-new/7.3.8-listening-room.webp"
-  }
+    "New: Notchy's desktop window has a Now screen, a mini player, focus mode, large or full-screen lyrics, and becomes a side panel when you drop it at a screen edge.",
+    "Notchy's timer can work on a checklist task you pick, notes turn into checklist items, and the timer length goes up or down 5 minutes at a time and is remembered.",
+    "Clock: show the day and date together, and choose the clock size and weight. Scroll over the tab bar to switch tabs.",
+    "Closed notch: an optional battery percentage next to the battery ring.",
+    "The camera and microphone lights stay on the notch whatever it is showing, and the camera light works on Windows 11 26H2.",
+    "Fixed: opening Buy Pro or Settings from the fullscreen listening room no longer leaves the screen unresponsive.",
+    "Fixed: no Bluetooth pop-up for devices that were already connected when Smart Notch starts.",
+    "Fixed: no crash report prompt when Smart Notch is opened again while it is still starting."
+  ]
 }

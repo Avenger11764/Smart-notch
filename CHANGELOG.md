@@ -1,5 +1,17 @@
 # Release notes
 
+## 7.3.10 — released
+
+- **New:** Notchy's desktop window has a Now screen, a mini player, focus mode, and large or full-screen lyrics. Drop it at a screen edge to make it a side panel.
+- Notchy's timer can work on a checklist task you pick, your notes can become checklist items, and the timer is 5 minutes longer or shorter at a click. The length is remembered.
+- **Clock:** show the day and date together, and choose the clock size and weight.
+- Scroll over the notch's tab bar to switch tabs.
+- **Closed notch:** an optional battery percentage next to the battery ring.
+- The camera and microphone lights stay on the notch whatever it is showing, and the camera light now works on Windows 11 26H2.
+- **Fixed:** opening Buy Pro or Settings from the fullscreen listening room no longer leaves the screen unresponsive.
+- **Fixed:** no Bluetooth pop-up for devices that were already connected when Smart Notch starts.
+- **Fixed:** no crash-report prompt when Smart Notch is opened again while it is still starting.
+
 ## 7.3.9 — released
 
 Fixes only; the features are the same as 7.3.8.

@@ -1,5 +1,10 @@
 # Release notes
 
+## 7.3.11 — released
+
+- **Fixed:** full-screen music stays open when you click on another monitor.
+- **Fixed:** live lyrics stay in sync. Word-timed lyrics are used only when the artist and song length match, so a cover or another recording of the same title no longer runs ahead or behind.
+
 ## 7.3.10 — released
 
 - **New:** Notchy's desktop window has a Now screen, a mini player, focus mode, and large or full-screen lyrics. Drop it at a screen edge to make it a side panel.

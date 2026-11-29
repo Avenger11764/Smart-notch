@@ -8,7 +8,7 @@ A Dynamic Island–style notch for Windows: music with synced lyrics, system sta
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
-**Latest: 7.3.10 — live in Microsoft Store.** Notchy's desktop window gets a Now screen, a mini player, focus mode, full-screen lyrics and a side panel; the clock shows the day and date together; an optional battery percentage; and fixes for the fullscreen listening room and the Bluetooth pop-up at start. See [CHANGELOG.md](CHANGELOG.md) for details.
+**Latest: 7.3.11 — live in Microsoft Store.** Full-screen music stays open when you click on another monitor, and live lyrics stay in sync. It also has everything from 7.3.10: Notchy's desktop window screens and modes, clock and battery options. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 **Community:** join the [Smart Notch Discord](https://discord.gg/hsAYVpVeas) to get updates first, see what's coming next, report bugs and suggest features.
 

@@ -1,5 +1,5 @@
 {
-  "version": "7.3.11",
+  "version": "7.3.12",
   "changelog": [
     "New: Notchy's desktop window has a Now screen, a mini player, focus mode, large or full-screen lyrics, and becomes a side panel when you drop it at a screen edge.",
     "Notchy's timer can work on a checklist task you pick, notes turn into checklist items, and the timer length goes up or down 5 minutes at a time and is remembered.",
@@ -7,7 +7,7 @@
     "Closed notch: an optional battery percentage next to the battery ring.",
     "The camera and microphone lights stay on the notch whatever it is showing, and the camera light works on Windows 11 26H2.",
     "Fixed: full-screen music stays open when you click on another monitor, and opening Buy Pro or Settings from it no longer leaves the screen unresponsive.",
-    "Fixed: live lyrics stay in sync. Word-timed lyrics are used only when the artist and song length match, so a cover or another recording of the same title no longer runs ahead or behind.",
+    "Fixed: live lyrics keep the spaces between words, and stay in sync: word-timed lyrics are used only when the artist and song length match.",
     "Fixed: no Bluetooth pop-up at start for devices that were already connected, and no crash report prompt when Smart Notch is opened again while it is still starting."
   ]
 }

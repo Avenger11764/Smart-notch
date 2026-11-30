@@ -1,5 +1,9 @@
 # Release notes
 
+## 7.3.12 — released
+
+- **Fixed:** live lyrics keep the spaces between words. Many songs showed whole lines run together ("Jetskislidebut…").
+
 ## 7.3.11 — released
 
 - **Fixed:** full-screen music stays open when you click on another monitor.

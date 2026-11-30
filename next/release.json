@@ -1,0 +1,35 @@
+{
+  "version": "7.3.13",
+  "changelog": [
+    "New: a Giveaway page in Settings. Make an Instagram Reel with Smart Notch for a chance to win Smart Notch Pro this Christmas.",
+    "Notchy's desktop window has a Now screen, a mini player, focus mode and large or full-screen lyrics, and becomes a side panel at a screen edge. Its timer can work on a checklist task you pick.",
+    "Clock: show the day and date together, and choose the clock size and weight. Scroll over the tab bar to switch tabs. The closed notch can show a battery percentage next to the battery ring.",
+    "The camera and microphone lights stay on the notch whatever it is showing, and the camera light works on Windows 11 26H2.",
+    "Fixed: full-screen music stays open when you click on another monitor, and opening Buy Pro or Settings from it no longer leaves the screen unresponsive.",
+    "Fixed: live lyrics keep the spaces between words, and stay in sync: word-timed lyrics are used only when the artist and song length match.",
+    "Fixed: no Bluetooth pop-up at start for devices that were already connected, and no crash report prompt when Smart Notch is opened again while it is still starting.",
+    "Fixed: Night light in Controls works on Windows 10; all tabs fit in the open notch on small screens; the Bar style follows the clock and date settings; Show desktop and Notchy alerts respect Hide behind maximised windows."
+  ],
+  "notes": [
+    "**New:** a Giveaway page in Settings. Make an Instagram Reel showing how you use Smart Notch for a chance to win Smart Notch Pro this Christmas.",
+    "**Fixed:** the Night light button in Controls works on Windows 10.",
+    "**Fixed:** all tabs fit in the open notch on small screens, with no scrolling.",
+    "**Fixed:** the Bar style follows the clock and date settings.",
+    "**Fixed:** Show desktop and Notchy alerts respect \"Hide behind maximised windows\"."
+  ],
+  "readme": "A Giveaway page in Settings (win Smart Notch Pro this Christmas), Night light on Windows 10, all tabs fit on small screens, and the Bar style follows the clock settings. See [CHANGELOG.md](CHANGELOG.md) for details.",
+  "event": {
+    "id": "giveaway-2026",
+    "title": "Win Smart Notch Pro this Christmas",
+    "text": "Make an Instagram Reel showing how you use Smart Notch. The 5 best Reels win Smart Notch Pro, announced on December 25.",
+    "steps": [
+      "Post a public Instagram Reel using Smart Notch on your PC.",
+      "Tag @thetech.avi and add #SmartNotchGiveaway #smartnotch #usesmartnotch.",
+      "Send us your Reel with the form before December 20."
+    ],
+    "note": "Winners are picked for creativity and how well the Reel shows Smart Notch, not likes. Free to enter. Winners get a Microsoft Store promo code by email. Not sponsored by or affiliated with Instagram.",
+    "button": "Enter giveaway",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSePS81U7eyuIs-4d6Fo-DEVKD22elMTEY8tvSu_gsNZwnZvWw/viewform",
+    "until": "2026-12-21T00:00:00+05:30"
+  }
+}

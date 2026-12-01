@@ -8,7 +8,7 @@ A Dynamic Island–style notch for Windows: music with synced lyrics, system sta
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
-**Latest: 7.3.12 — live in Microsoft Store.** Live lyrics keep the spaces between words, stay in sync, and full-screen music stays open when you click on another monitor. It also has everything from 7.3.10: Notchy's desktop window screens and modes, clock and battery options. See [CHANGELOG.md](CHANGELOG.md) for details.
+**Latest: 7.3.13 — live in Microsoft Store.** A Giveaway page in Settings (win Smart Notch Pro this Christmas), Night light on Windows 10, all tabs fit on small screens, and the Bar style follows the clock settings. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 **Community:** join the [Smart Notch Discord](https://discord.gg/hsAYVpVeas) to get updates first, see what's coming next, report bugs and suggest features.
 

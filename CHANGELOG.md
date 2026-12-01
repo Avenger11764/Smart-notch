@@ -1,5 +1,13 @@
 # Release notes
 
+## 7.3.13 — released
+
+- **New:** a Giveaway page in Settings. Make an Instagram Reel showing how you use Smart Notch for a chance to win Smart Notch Pro this Christmas.
+- **Fixed:** the Night light button in Controls works on Windows 10.
+- **Fixed:** all tabs fit in the open notch on small screens, with no scrolling.
+- **Fixed:** the Bar style follows the clock and date settings.
+- **Fixed:** Show desktop and Notchy alerts respect "Hide behind maximised windows".
+
 ## 7.3.12 — released
 
 - **Fixed:** live lyrics keep the spaces between words. Many songs showed whole lines run together ("Jetskislidebut…").

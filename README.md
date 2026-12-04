@@ -8,7 +8,7 @@ A Dynamic Island–style notch for Windows: music with synced lyrics, system sta
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
-**Latest: 7.3.13 — live in Microsoft Store.** A Giveaway page in Settings (win Smart Notch Pro this Christmas), Night light on Windows 10, all tabs fit on small screens, and the Bar style follows the clock settings. See [CHANGELOG.md](CHANGELOG.md) for details.
+**Latest: 7.4.1 — live in Microsoft Store.** A new look with a bubble tab bar and Home tiles, live bubbles beside the notch, a Motion background and the Emote lyric style, lighter fullscreen lyrics, and fixes for slow-connection lyrics, the chosen monitor and quitting. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 **Community:** join the [Smart Notch Discord](https://discord.gg/hsAYVpVeas) to get updates first, see what's coming next, report bugs and suggest features.
 

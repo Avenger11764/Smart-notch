@@ -1,5 +1,16 @@
 # Release notes
 
+## 7.4.1 — released
+
+- **New:** a new look you can turn on in Settings > Appearance: a bubble tab bar with your six tabs and More, Home as tiles, rounder cards and a springier open. The classic look stays the default.
+- **New:** live bubbles. When several things are live, the closed notch keeps one and the rest wait in bubbles beside it. Click a bubble to swap it into the notch, double-click to open it.
+- **New:** a Motion background in the listening room, with the album cover slowly drifting behind the lyrics.
+- **New:** Emote, a Pro lyric style: words with a feeling, like love, rain or dancing, get an emoji sticker as they are sung.
+- **Improved:** fullscreen lyrics do less work on every frame, and the scroll to each new line stays smooth.
+- **Fixed:** lyrics load on slow connections.
+- **Fixed:** Smart Notch stays on the monitor you chose after a restart.
+- **Fixed:** quitting Smart Notch no longer hangs.
+
 ## 7.3.13 — released
 
 - **New:** a Giveaway page in Settings. Make an Instagram Reel showing how you use Smart Notch for a chance to win Smart Notch Pro this Christmas.

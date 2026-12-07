@@ -1,0 +1,16 @@
+{
+  "version": "7.4.2",
+  "changelog": [
+    "Smoother all round: the notch does less work on every frame, so Home, Now playing, System stats and the listening room use less CPU, and the first open of the notch, Now playing and fullscreen no longer stutters.",
+    "Listening room: the Visualizer, Lyrics, Light and audio output buttons are now even pills whose labels never get cut off.",
+    "Music cards on Home have a button that opens the fullscreen listening room.",
+    "Fixed: in the new look, text and buttons no longer overlap or get cut off."
+  ],
+  "notes": [
+    "**Improved:** smoother all round: Home, Now playing, System stats and the listening room use less CPU, and the first open of the notch, Now playing and fullscreen no longer stutters.",
+    "**Improved:** the listening room’s Visualizer, Lyrics, Light and audio output buttons are even pills whose labels never get cut off.",
+    "**New:** music cards on Home have a button that opens the fullscreen listening room.",
+    "**Fixed:** in the new look, text and buttons no longer overlap or get cut off."
+  ],
+  "readme": "A smoother, lighter notch, even buttons in the listening room, a fullscreen button on Home’s music cards, and new-look layout fixes. See [CHANGELOG.md](CHANGELOG.md) for details."
+}

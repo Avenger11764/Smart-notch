@@ -1,5 +1,12 @@
 # Release notes
 
+## 7.4.2 — released
+
+- **Improved:** smoother all round: Home, Now playing, System stats and the listening room use less CPU, and the first open of the notch, Now playing and fullscreen no longer stutters.
+- **Improved:** the listening room’s Visualizer, Lyrics, Light and audio output buttons are even pills whose labels never get cut off.
+- **New:** music cards on Home have a button that opens the fullscreen listening room.
+- **Fixed:** in the new look, text and buttons no longer overlap or get cut off.
+
 ## 7.4.1 — released
 
 - **New:** a new look you can turn on in Settings > Appearance: a bubble tab bar with your six tabs and More, Home as tiles, rounder cards and a springier open. The classic look stays the default.

@@ -1,14 +1,10 @@
 {
-  "version": "7.4.1",
+  "version": "7.4.2",
   "changelog": [
-    "New look: a bubble tab bar with your six tabs and More, Home as tiles, rounder cards and a springier open. Turn it on in Settings > Appearance.",
-    "Live bubbles: when several things are live, the closed notch keeps one and the rest wait in bubbles beside it. Click a bubble to swap it into the notch, double-click to open it.",
-    "Listening room: a Motion background with the album cover slowly drifting behind the lyrics, and the Background choices now fit in the Lyrics panel.",
-    "Fullscreen lyrics are lighter: the lyrics and the colour background do less work on every frame, and the scroll to each new line stays smooth.",
-    "New Pro lyric style, Emote: words with a feeling, like love, rain or dancing, get an emoji sticker as they are sung.",
-    "Fixed: lyrics now load on slow connections. Smart Notch waits longer, tries again, and looks once more if the network failed.",
-    "Fixed: Smart Notch stays on the monitor you chose after a restart, even when Windows renames that monitor.",
-    "Fixed: quitting Smart Notch no longer hangs or shows as not responding."
+    "Smoother all round: the notch does less work on every frame, so Home, Now playing, System stats and the listening room use less CPU, and the first open of the notch, Now playing and fullscreen no longer stutters.",
+    "Listening room: the Visualizer, Lyrics, Light and audio output buttons are now even pills whose labels never get cut off.",
+    "Music cards on Home have a button that opens the fullscreen listening room.",
+    "Fixed: in the new look, text and buttons no longer overlap or get cut off."
   ],
   "event": {
     "id": "giveaway-2026",

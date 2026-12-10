@@ -15,9 +15,13 @@ This is the public product and support repository. The application source is mai
 ## What it does
 
 - **Three styles:** an edge notch, a floating pill or a full-width bar, on the top or either side of any display.
+- **Two looks:** the classic look, or the new look with a bubble tab bar and Home as tiles. When several things are live, the closed notch keeps one and the rest wait in bubbles beside it.
 - **Music:** artwork, controls, audio output switching and synced lyrics for Spotify, browsers and other media apps, plus a fullscreen listening room with visualizers.
 - **System stats:** CPU, memory, network, storage, battery and uptime in one view. Pick which tiles you want, and what the closed notch shows (battery on laptops, CPU or memory on desktops).
 - **Everyday controls:** volume, brightness, Bluetooth devices, weather, and shortcuts to Calculator, Snipping Tool and Task Manager.
+- **Capture:** take a screenshot of the full screen or an area, or record your screen with system sound and microphone.
+- **Teleprompter:** read your script right under the camera, at the pace you set (scripts up to 300 words).
+- **Notifications:** pop-ups from other apps show in a tidy card on the notch.
 - **Focus timer:** work and break sessions with a task list you can reorder by dragging and sort.
 - **Privacy indicators:** green and orange dots while an app uses your camera or microphone.
 
@@ -30,6 +34,8 @@ Everything above is free. Smart Notch Pro is a one-time upgrade through Microsof
 - **Drop Shelf, Clipboard history** (pins, images, smart actions), **Download progress** and the **Volume Mixer**.
 - **Phone link** (from 7.2.9): scan a QR code to send files between the Drop Shelf and your phone over Wi-Fi. No app or account needed.
 - **Quick Apps**, the **Invisibility Cloak** privacy blur, fullscreen music extras and custom notch size and placement.
+- **Smart Morph** (beta): the closed notch reshapes itself for music, the Focus timer, charging and battery, and finished downloads.
+- **Liquid glass**, lyric styles such as **Emote**, and an unlimited **Teleprompter** that hides from screen shares and recordings.
 
 Agent features depend on the agent tools being installed and signed in; usage figures come from each provider.
 

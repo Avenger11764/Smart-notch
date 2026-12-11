@@ -1,5 +1,13 @@
 # Release notes
 
+## 7.4.3 — released
+
+- **New:** a mystery event in Settings. It unlocks on December 15.
+- **Improved:** a Bluetooth device that keeps connecting and dropping, like some phones, no longer pops up on the notch again and again. A new switch in Settings > General turns Bluetooth connect alerts off.
+- **Improved:** Windows notifications in the notch stay quiet while Windows Do not disturb is on, and a new switch turns them off.
+- **Fixed:** Notchy’s camera can get camera access from Windows, and says why when it can’t open.
+- **Fixed:** Smart Notch stays on the monitor you chose when Windows starts.
+
 ## 7.4.2 — released
 
 - **Improved:** smoother all round: Home, Now playing, System stats and the listening room use less CPU, and the first open of the notch, Now playing and fullscreen no longer stutters.

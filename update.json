@@ -1,10 +1,11 @@
 {
-  "version": "7.4.2",
+  "version": "7.4.3",
   "changelog": [
-    "Smoother all round: the notch does less work on every frame, so Home, Now playing, System stats and the listening room use less CPU, and the first open of the notch, Now playing and fullscreen no longer stutters.",
-    "Listening room: the Visualizer, Lyrics, Light and audio output buttons are now even pills whose labels never get cut off.",
-    "Music cards on Home have a button that opens the fullscreen listening room.",
-    "Fixed: in the new look, text and buttons no longer overlap or get cut off."
+    "A mystery event is coming. Find it in Settings: it unlocks on December 15.",
+    "Bluetooth: a device that keeps connecting and dropping, like some phones, no longer pops up on the notch again and again. A new switch in Settings > General turns Bluetooth connect alerts off.",
+    "Windows notifications in the notch stay quiet while Windows Do not disturb is on, and a new switch turns them off.",
+    "Notchy’s camera can now get camera access from Windows, and says why when it can’t open.",
+    "Fixed: Smart Notch stays on the monitor you chose when Windows starts."
   ],
   "event": {
     "id": "giveaway-2026",

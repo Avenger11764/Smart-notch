@@ -1,5 +1,10 @@
 # Release notes
 
+## 7.4.5 — released
+
+- **Fixed:** Pro no longer asks you to buy it again when Microsoft Store can’t be reached for a moment, for example right after a restart.
+- **Improved:** if Restore purchases can’t check your license, the message under it now says why.
+
 ## 7.4.4 — released
 
 - **Fixed:** the Night light and Do not disturb buttons now really switch them in Windows.

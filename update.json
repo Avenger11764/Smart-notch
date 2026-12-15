@@ -1,24 +1,11 @@
 {
-  "version": "7.4.3",
+  "version": "7.4.4",
   "changelog": [
-    "A mystery event is coming. Find it in Settings: it unlocks on December 15.",
-    "Bluetooth: a device that keeps connecting and dropping, like some phones, no longer pops up on the notch again and again. A new switch in Settings > General turns Bluetooth connect alerts off.",
-    "Windows notifications in the notch stay quiet while Windows Do not disturb is on, and a new switch turns them off.",
-    "Notchy’s camera can now get camera access from Windows, and says why when it can’t open.",
-    "Fixed: Smart Notch stays on the monitor you chose when Windows starts."
-  ],
-  "event": {
-    "id": "giveaway-2026",
-    "title": "Win Smart Notch Pro this Christmas",
-    "text": "Make an Instagram Reel showing how you use Smart Notch. The 5 best Reels win Smart Notch Pro, announced on December 25.",
-    "steps": [
-      "Post a public Instagram Reel using Smart Notch on your PC.",
-      "Tag @thetech.avi and add #SmartNotchGiveaway #smartnotch #usesmartnotch.",
-      "Send us your Reel with the form before December 15."
-    ],
-    "note": "Winners are picked for creativity and how well the Reel shows Smart Notch, not likes. Free to enter. Winners get a Microsoft Store promo code by email. Not sponsored by or affiliated with Instagram.",
-    "button": "Enter giveaway",
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSePS81U7eyuIs-4d6Fo-DEVKD22elMTEY8tvSu_gsNZwnZvWw/viewform",
-    "until": "2026-12-15T00:00:00+05:30"
-  }
+    "Fixed: the Night light and Do not disturb buttons now really switch them in Windows.",
+    "Fixed: a notch hidden with a double-click no longer pops out blank when a new song starts. To see new songs while it’s hidden, turn on New songs while hidden in Settings > Widgets > Smart Morph.",
+    "Fixed: Hide behind maximised windows now only steps behind maximised windows. The notch stays on top of all others.",
+    "Notifications have their own section in Settings > General.",
+    "Notification cards show the app’s real name.",
+    "Fixed: the fullscreen listening room stays clickable after you open Settings from it."
+  ]
 }

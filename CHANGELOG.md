@@ -1,5 +1,14 @@
 # Release notes
 
+## 7.4.4 — released
+
+- **Fixed:** the Night light and Do not disturb buttons now really switch them in Windows.
+- **Fixed:** a notch hidden with a double-click no longer pops out blank when a new song starts. To see new songs while it’s hidden, turn on New songs while hidden in Settings > Widgets > Smart Morph.
+- **Fixed:** Hide behind maximised windows now only steps behind maximised windows. The notch stays on top of all others.
+- **Improved:** notifications have their own section in Settings > General.
+- **Improved:** notification cards show the app’s real name.
+- **Fixed:** the fullscreen listening room stays clickable after you open Settings from it.
+
 ## 7.4.3 — released
 
 - **New:** a mystery event in Settings. It unlocks on December 15.

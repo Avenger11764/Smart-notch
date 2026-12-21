@@ -4,7 +4,7 @@
 
 A Dynamic Island–style notch for Windows: music with synced lyrics, system stats, Bluetooth, focus timer and quick controls at the top of your screen, plus Notchy, a companion that follows your AI coding agents.
 
-[Get Smart Notch from Microsoft Store](https://apps.microsoft.com/detail/9N1D46F5X565) · [Website](https://smart-notch-windows.vercel.app/) · [Join the Discord](https://discord.gg/hsAYVpVeas) · [Report a problem](https://github.com/Avenger11764/Smart-notch/issues/new/choose) · [Release notes](CHANGELOG.md)
+[Get Smart Notch from Microsoft Store](https://apps.microsoft.com/detail/9N1D46F5X565) · [Website](https://smartnotch.in/) · [Join the Discord](https://discord.gg/hsAYVpVeas) · [Report a problem](https://github.com/Avenger11764/Smart-notch/issues/new/choose) · [Release notes](CHANGELOG.md)
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
@@ -17,7 +17,7 @@ This is the public product and support repository. The application source is mai
 - **Three styles:** an edge notch, a floating pill or a full-width bar, on the top or either side of any display.
 - **Two looks:** the classic look, or the new look with a bubble tab bar and Home as tiles. When several things are live, the closed notch keeps one and the rest wait in bubbles beside it.
 - **Music:** artwork, controls, audio output switching and synced lyrics for Spotify, browsers and other media apps, plus a fullscreen listening room with visualizers.
-- **System stats:** CPU, memory, network, storage, battery and uptime in one view. Pick which tiles you want, and what the closed notch shows (battery on laptops, CPU or memory on desktops).
+- **System stats:** CPU, memory, network, storage, battery and uptime in one view. Pick which tiles you want, and what the closed notch shows (battery on laptops, CPU or memory on desktops). Game stats keep FPS, CPU, GPU and memory in the corner of the screen.
 - **Everyday controls:** volume, brightness, Bluetooth devices, weather, and shortcuts to Calculator, Snipping Tool and Task Manager.
 - **Capture:** take a screenshot of the full screen or an area, or record your screen with system sound and microphone.
 - **Teleprompter:** read your script right under the camera, at the pace you set (scripts up to 300 words).
@@ -27,7 +27,7 @@ This is the public product and support repository. The application source is mai
 
 ## Free and Pro
 
-Everything above is free. Smart Notch Pro is a one-time upgrade through Microsoft Store that adds:
+Everything above is free. Smart Notch Pro is a one-time upgrade through Microsoft Store, or for ₹94 by UPI, card or netbanking in India (from 7.4.6), that adds:
 
 - **Notchy:** follows Claude Code, Codex and Antigravity as they work, shows each step and file change, lets you answer questions and permission requests from the notch, and includes account usage and a detachable desktop screen.
 - **Edge Light:** a bright band around your screen to light your face on video calls.

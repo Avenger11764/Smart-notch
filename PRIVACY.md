@@ -1,8 +1,8 @@
 # Smart Notch Privacy Policy
 
-**Last updated: 9 November 2026**
+**Last updated: 21 December 2026**
 
-**Current release reviewed: Smart Notch 7.1.5 for Windows.**
+**Full review: Smart Notch 7.1.5 for Windows. Direct purchases reviewed for 7.4.6.**
 
 This policy describes Smart Notch for Windows, including its Free features and optional Smart Notch Pro add-on, published by Dev_avinash (GitHub: Avenger11764). Features available to you depend on your installed version and settings.
 
@@ -40,6 +40,7 @@ Removing a Shelf reference does not necessarily delete the original file. Discon
 Smart Notch is not entirely offline. Depending on the feature and version:
 
 - **Microsoft Store** handles purchase, license checks, restoration and app distribution. The app receives product, price and entitlement information; it does not receive your payment-card details from Store checkout.
+- **Razorpay** (from 7.4.6, only if you buy Pro directly in India) processes the payment and the details you give at checkout, under its own privacy policy. The app does not receive or store your card, UPI or bank details. We keep the email address you enter, the Razorpay order and payment ids, the amount, the date, your licence key and a random install id for each PC the key is used on. **Supabase** stores these records in its Mumbai (India) region, the app contacts it to activate and check the key, and **Gmail** sends the email with your key. See the [website privacy policy](https://smartnotch.in/privacy.html#purchases).
 - **GitHub** hosts public update metadata, documentation and support. Update checks contact GitHub and may query Microsoft's Store listing services.
 - **wttr.in** provides weather. A weather request exposes your network IP address to that service, which can use it to infer an approximate location.
 - **LRCLIB** receives track/artist information and related lookup parameters to find lyrics.

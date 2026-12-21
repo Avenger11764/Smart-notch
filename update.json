@@ -1,7 +1,13 @@
 {
-  "version": "7.4.5",
+  "version": "7.4.6",
   "changelog": [
-    "Fixed: Pro no longer asks you to buy it again when Microsoft Store can’t be reached for a moment, for example right after a restart.",
-    "If Restore purchases can’t check your license, the message under it now says why."
+    "Live lyrics, easier to find: the line being sung now shows on the Home music card, every music card has a Lyrics button, and the tray menu has Live lyrics. You can also have the listening room open by itself when music starts.",
+    "Listening room: its options are now round buttons in the bottom-right corner, and in the lyrics-only view they fade away until you move the pointer.",
+    "Smart Notch on every monitor (Pro, beta): a notch on each monitor, each with its own size, sides, tabs and look. Turn it on in Settings > General.",
+    "Edge line: the notch can rest as a thin line at the top of the screen. Click it to open the notch; with Pro, point at it to peek at the small notch. Settings > General > Behaviour.",
+    "Game stats: a Home button shows FPS, CPU, GPU and memory in the corner of the screen until you turn it off. FPS needs a one-time Windows approval.",
+    "Also new: the closed notch can show the song’s cover while music plays (Settings > General > Closed notch), and app notifications can be set to Follow Windows, Always on or Always off. WhatsApp Web notifications are now named WhatsApp.",
+    "In India, you can now buy Pro with UPI: pay ₹94 once by scanning a QR code, or by card or netbanking. Settings > Buy Pro. Payments are processed by Razorpay.",
+    "Smoother and fixed: the notch opens without stuttering and its content appears sooner. Also fixed: Liquid Glass corners at large display scaling, quitting when the tray icon got stuck, a crash prompt after a normal restart, and repeated graphics crashes (Smart Notch now restarts with software drawing)."
   ]
 }

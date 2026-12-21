@@ -1,5 +1,18 @@
 # Release notes
 
+## 7.4.6 — released
+
+- **New:** live lyrics are easier to find. The line being sung shows on the Home music card, every music card has a Lyrics button, and the tray menu has Live lyrics. The listening room can also open by itself when music starts.
+- **New:** Smart Notch on every monitor (Pro, beta): a notch on each monitor, each with its own size, sides, tabs and look. Turn it on in Settings > General.
+- **New:** edge line. The notch can rest as a thin line at the top of the screen. Click it to open; with Pro, point at it to peek at the small notch.
+- **New:** Game stats. A Home button shows FPS, CPU, GPU and memory in the corner of the screen until you turn it off. FPS needs a one-time Windows approval.
+- **New:** the closed notch can show the song’s cover while music plays.
+- **New:** in India, Pro can be bought with UPI: ₹94 once, by QR code, card or netbanking, processed by Razorpay.
+- **Improved:** app notifications can follow Windows, stay always on or stay always off, and WhatsApp Web notifications are named WhatsApp.
+- **Improved:** the listening room’s options are round buttons that fade away in the lyrics-only view.
+- **Improved:** the notch opens without stuttering, and its content appears sooner.
+- **Fixed:** Liquid Glass corners at large display scaling, quitting when the tray icon got stuck, a crash prompt after a normal restart, and repeated graphics crashes.
+
 ## 7.4.5 — released
 
 - **Fixed:** Pro no longer asks you to buy it again when Microsoft Store can’t be reached for a moment, for example right after a restart.

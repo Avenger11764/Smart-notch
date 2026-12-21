@@ -8,7 +8,7 @@ A Dynamic Island–style notch for Windows: music with synced lyrics, system sta
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
-**Latest: 7.4.5 — live in Microsoft Store.** Pro stays unlocked when Microsoft Store can’t be reached for a moment, and Restore purchases says why when it can’t check your license. See [CHANGELOG.md](CHANGELOG.md) for details.
+**Latest: 7.4.6 — live in Microsoft Store.** Live lyrics that are easier to find, a notch on every monitor (Pro, beta), an edge line, Game stats with FPS, cover art in the closed notch, and Pro with UPI in India. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 **Community:** join the [Smart Notch Discord](https://discord.gg/hsAYVpVeas) to get updates first, see what's coming next, report bugs and suggest features.
 

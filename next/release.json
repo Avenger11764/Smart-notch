@@ -1,0 +1,15 @@
+{
+  "version": "7.4.8",
+  "changelog": [
+    "Game stats now stays in front of games such as Roblox that put their own window on top.",
+    "If a game in exclusive full screen hides Game stats, Smart Notch tells you once how to fix it: set the game to borderless full screen.",
+    "Night light: on Windows 10 the button now opens Windows' Night light settings, and on Windows 11 it changes Night light only when that is safe. This fixes Display settings breaking on some Windows 10 PCs after using the button."
+  ],
+  "notes": [
+    "**Fixed:** Game stats stays in front of games such as Roblox that put their own window on top.",
+    "**Fixed:** Night light on Windows 10. The button now opens Windows’ Night light settings, because changing it directly could break Display settings on some PCs.",
+    "**Improved:** on Windows 11, the Night light button changes Night light only when that is safe.",
+    "**Improved:** if a game in exclusive full screen hides Game stats, Smart Notch tells you once how to fix it."
+  ],
+  "readme": "Game stats stays in front of games such as Roblox, and the Night light button no longer breaks Display settings on some Windows 10 PCs. See [CHANGELOG.md](CHANGELOG.md) for details."
+}

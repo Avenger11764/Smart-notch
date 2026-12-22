@@ -1,5 +1,12 @@
 # Release notes
 
+## 7.4.7 — released
+
+- **Fixed:** Game stats stays in front of games such as Roblox that put their own window on top.
+- **Fixed:** Night light on Windows 10. The button now opens Windows’ Night light settings, because changing it directly could break Display settings on some PCs.
+- **Improved:** on Windows 11, the Night light button changes Night light only when that is safe.
+- **Improved:** if a game in exclusive full screen hides Game stats, Smart Notch tells you once how to fix it.
+
 ## 7.4.6 — released
 
 - **New:** live lyrics are easier to find. The line being sung shows on the Home music card, every music card has a Lyrics button, and the tray menu has Live lyrics. The listening room can also open by itself when music starts.

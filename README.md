@@ -2,7 +2,7 @@
 
 ![Smart Notch](icon.png)
 
-A Dynamic Island–style notch for Windows: music with synced lyrics, system stats, Bluetooth, focus timer and quick controls at the top of your screen, plus Notchy, a companion that follows your AI coding agents.
+A Dynamic Island–style notch for Windows: music with synced lyrics, system stats, Bluetooth, focus timer and quick controls at the top of your screen, a free Dock for your apps at the bottom, plus Notchy, a companion that follows your AI coding agents.
 
 [Get Smart Notch from Microsoft Store](https://apps.microsoft.com/detail/9N1D46F5X565) · [Website](https://smartnotch.in/) · [Join the Discord](https://discord.gg/hsAYVpVeas) · [Report a problem](https://github.com/Avenger11764/Smart-notch/issues/new/choose) · [Release notes](CHANGELOG.md)
 
@@ -14,6 +14,7 @@ This is the public product and support repository. The application source is mai
 
 ## What it does
 
+- **The Dock** (new in 7.5.2): a dock for your apps with window previews, Music with lyrics, a Control Center you can arrange, a calendar with your notifications and its own search. It is off until you turn it on in Settings > Dock. While it is on, the Windows taskbar is hidden; you can keep both with one switch.
 - **Three styles:** an edge notch, a floating pill or a full-width bar, on the top or either side of any display.
 - **Two looks:** the classic look, or the new look with a bubble tab bar and Home as tiles. When several things are live, the closed notch keeps one and the rest wait in bubbles beside it.
 - **Music:** artwork, controls, audio output switching and synced lyrics for Spotify, browsers and other media apps, plus a fullscreen listening room with visualizers.
@@ -25,7 +26,7 @@ This is the public product and support repository. The application source is mai
 - **Focus timer:** work and break sessions with a task list you can reorder by dragging and sort.
 - **Privacy indicators:** green and orange dots while an app uses your camera or microphone.
 
-## Free and Pro
+## Free, Pro and Pro Plus
 
 Everything above is free. Smart Notch Pro is a one-time upgrade through Microsoft Store, or for ₹94 by UPI, card or netbanking in India (from 7.4.6), that adds:
 
@@ -37,13 +38,17 @@ Everything above is free. Smart Notch Pro is a one-time upgrade through Microsof
 - **Smart Morph** (beta): the closed notch reshapes itself for music, the Focus timer, charging and battery, and finished downloads.
 - **Liquid glass**, lyric styles such as **Emote**, and an unlimited **Teleprompter** that hides from screen shares and recordings.
 
+**Smart Notch Pro Plus** (from 7.5.2) is also a one-time purchase. It includes everything in Pro, and adds to the Dock: widgets, Scenes, folders, themes, your own icons, live icons, focus mode, unread counts, time per app and full search. Already have Pro? Upgrade from inside the app. In India you can pay through Microsoft Store or by UPI (₹149, or ₹55 to upgrade from Pro).
+
 Agent features depend on the agent tools being installed and signed in; usage figures come from each provider.
 
 ## A closer look
 
 [Browse all Store screenshots](screenshots/README.md)
 
-![Smart Notch dashboard](screenshots/01-free-dashboard.png)
+![Smart Notch open at the top of the screen](screenshots/20-notch-home.png)
+
+![The Dock](screenshots/19-dock.png)
 
 ![Notchy desktop — Pro](screenshots/09-notchy-desktop.png)
 

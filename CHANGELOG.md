@@ -7,8 +7,6 @@
 - **New:** while the Dock is on, the Windows taskbar is hidden. To keep both, turn off Hide the Windows taskbar in Settings > Dock. The taskbar always comes back when the Dock or Smart Notch closes.
 - **New:** Smart Notch Pro Plus. Everything in Pro, plus Dock widgets, Scenes, folders, themes, your own icons, live icons, focus mode and full search.
 - **New:** in India, Pro Plus can be bought with UPI for ₹149, and anyone who already has Pro can upgrade with UPI for ₹55.
-- **Fixed:** Game stats stays in front of games such as Roblox that put their own window on top.
-- **Fixed:** Night light on Windows 10. The button now opens Windows’ Night light settings, because changing it directly could break Display settings on some PCs.
 
 ## 7.4.7 — released
 

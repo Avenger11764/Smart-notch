@@ -1,8 +1,15 @@
 {
-  "version": "7.4.7",
+  "version": "7.5.2",
   "changelog": [
-    "Game stats now stays in front of games such as Roblox that put their own window on top.",
-    "If a game in exclusive full screen hides Game stats, Smart Notch tells you once how to fix it: set the game to borderless full screen.",
-    "Night light: on Windows 10 the button now opens Windows' Night light settings, and on Windows 11 it changes Night light only when that is safe. This fixes Display settings breaking on some Windows 10 PCs after using the button."
-  ]
+    "New: The Dock, free for everyone. Your apps grow under the pointer, with window previews, Music with lyrics, a Control Center you can arrange, a calendar with your notifications and its own search. It is off until you turn it on in Settings > Dock.",
+    "While the Dock is on, the Windows taskbar is hidden. To keep both, turn off Hide the Windows taskbar in Settings > Dock. The taskbar always comes back when the Dock or Smart Notch closes.",
+    "New: Smart Notch Pro Plus. Everything in Pro, plus Dock widgets, Scenes, folders, themes, your own icons, live icons, focus mode and full search.",
+    "In India, you can pay for Pro Plus with UPI too, or upgrade the Pro you already have, wherever you bought it.",
+    "Fixed: Game stats now stays in front of games such as Roblox, and the Night light button no longer breaks Display settings on some Windows 10 PCs."
+  ],
+  "highlight": {
+    "title": "Meet the Dock",
+    "text": "A dock for your PC, free for everyone: your apps, Music with lyrics, a Control Center and its own search. Turn it on in Settings > Dock.",
+    "image": "https://raw.githubusercontent.com/Avenger11764/Smart-notch/main/whats-new/7.5.0-dock.webp"
+  }
 }

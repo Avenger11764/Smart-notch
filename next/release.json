@@ -1,0 +1,18 @@
+{
+ "version": "7.5.3",
+ "changelog": [
+  "New: a Dock that is always on screen no longer covers your apps. Maximized windows end at the Dock, like with the taskbar. Choose it in Settings > Dock > Hide the Dock > Never.",
+  "Start, Search, Launcher and the other Dock icons are now as large as your apps.",
+  "The Windows taskbar now comes back even if Smart Notch crashes while part of it is frozen.",
+  "In India, the option to pay with UPI now also shows on PCs whose Windows region is set to another country.",
+  "Fixed a crash on PCs where a user folder is missing, and some false crash reports."
+ ],
+ "notes": [
+  "**New:** a Dock that is always on screen no longer covers your apps. Maximized windows end at the Dock, like with the taskbar. Choose it in Settings > Dock > Hide the Dock > Never.",
+  "**Improved:** Start, Search, Launcher and the other Dock icons are now as large as your apps.",
+  "**Fixed:** the Windows taskbar now comes back even if Smart Notch crashes while part of it is frozen.",
+  "**Fixed:** in India, the option to pay with UPI now also shows on PCs whose Windows region is set to another country.",
+  "**Fixed:** a crash on PCs where a user folder is missing, and some false crash reports."
+ ],
+ "readme": "A Dock that is always on screen no longer covers your apps, larger Dock icons, and UPI for everyone in India. See [CHANGELOG.md](CHANGELOG.md) for details."
+}

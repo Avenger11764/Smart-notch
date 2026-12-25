@@ -8,7 +8,7 @@ A Dynamic Island–style notch for Windows: music with synced lyrics, system sta
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
-**Latest: 7.5.2 — live in Microsoft Store.** Meet the Dock: a free dock for your apps, with Music and lyrics, a Control Center, a calendar and its own search. Pro Plus adds widgets, Scenes, folders and themes. See [CHANGELOG.md](CHANGELOG.md) for details.
+**Latest: 7.5.3 — live in Microsoft Store.** A Dock that is always on screen no longer covers your apps, larger Dock icons, and UPI for everyone in India. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 **Community:** join the [Smart Notch Discord](https://discord.gg/hsAYVpVeas) to get updates first, see what's coming next, report bugs and suggest features.
 

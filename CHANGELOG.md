@@ -1,5 +1,13 @@
 # Release notes
 
+## 7.5.3 — released
+
+- **New:** a Dock that is always on screen no longer covers your apps. Maximized windows end at the Dock, like with the taskbar. Choose it in Settings > Dock > Hide the Dock > Never.
+- **Improved:** Start, Search, Launcher and the other Dock icons are now as large as your apps.
+- **Fixed:** the Windows taskbar now comes back even if Smart Notch crashes while part of it is frozen.
+- **Fixed:** in India, the option to pay with UPI now also shows on PCs whose Windows region is set to another country.
+- **Fixed:** a crash on PCs where a user folder is missing, and some false crash reports.
+
 ## 7.5.2 — released
 
 - **New:** the Dock, free for everyone. Your apps grow under the pointer, with window previews, Music with lyrics, a Control Center you can arrange, a calendar with your notifications and its own search. It is off until you turn it on in Settings > Dock.

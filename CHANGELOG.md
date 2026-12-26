@@ -1,5 +1,16 @@
 # Release notes
 
+## 7.5.4 — released
+
+- **New:** take the record player out of the Dock. Open Music in the Dock and drag the record anywhere on your screen. Drop it on an edge and it shows as a half disc. Lift the needle to pause, or flick the disc to change songs.
+- **Improved:** the Dock's Control Center has a new look: named buttons, slimmer sliders, the colours of the song you play and how far it is.
+- **New:** the Dock now shows on every monitor, and it can sit at the top of the screen when the notch is on another edge. Choose both in Settings > Dock.
+- **New:** pin background apps to the Dock, and make its icons as small as 15 px. Clicking a background app now opens it like in the Windows taskbar.
+- **Fixed:** Smart Notch now starts again by itself if it freezes for a minute, and a Dock crash is gone.
+- **Fixed:** Task Manager opens from the Dock again, the Dock stays at the edge of the screen, and it stays in view while Start is open.
+- **Fixed:** the Dock's background apps show on Windows 10 too, the button to show the Windows taskbar for 20 seconds works, and Ethernet has its own icon.
+- **Improved:** the Dock uses less memory and processor time, and Settings has new switches and sliders.
+
 ## 7.5.3 — released
 
 - **New:** a Dock that is always on screen no longer covers your apps. Maximized windows end at the Dock, like with the taskbar. Choose it in Settings > Dock > Hide the Dock > Never.

@@ -1,5 +1,16 @@
 # Release notes
 
+## 7.5.6 — released
+
+- **New:** a Start panel made for the Dock, with your pinned apps, search and power buttons. Choose Smart Notch Start in Settings > Dock.
+- **New:** Notes in the Dock. Type on paper with a typewriter under a small lamp, and it saves as you write. One note is free, more come with Pro Plus.
+- **New:** tear a note off and keep it on your desktop as a sticky note. A deleted note is crumpled up and goes to the Recycle Bin.
+- **New:** choose the icon and colour of the Dock's Start button, or use your own logo with Pro Plus.
+- **New:** when more than one app plays music or video, click the cover in the notch to switch between them.
+- **New** in Settings: keep the notch and the Dock on screen over full-screen apps, and a shortcut for the Dock's search.
+- **Fixed:** Start, search and screenshots no longer hide the Dock, Discord and web apps show one icon, and moving the Dock to the notch's edge takes one click.
+- **Fixed:** the notch opens again after it reloads, question cards fit on a side notch, and Windows can reopen Smart Notch after a freeze.
+
 ## 7.5.5 — released
 
 - **New:** take the record player out of the Dock. Open Music in the Dock and drag the record anywhere on your screen. Drop it on an edge and it shows as a half disc. Lift the needle to pause, or flick the disc to change songs.

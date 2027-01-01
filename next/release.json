@@ -19,5 +19,6 @@
   "**Improved:** the Dock's panels open without a stutter the first time, and Smart Notch uses less memory and processor time at rest.",
   "**Fixed:** the area around a hidden Dock no longer blocks clicks, and freezes when Windows Explorer hangs are gone.",
   "**Improved:** the Pro volume mixer in the notch now shows the app that is playing first."
- ]
+ ],
+ "readme": "A right-click menu for apps and files in the Dock, volume for each app, lyrics on the record player, and settings backup. See [CHANGELOG.md](CHANGELOG.md) for details."
 }

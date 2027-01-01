@@ -1,5 +1,12 @@
 # Release notes
 
+## 7.5.8 — released
+
+- **Fixed:** with more than one monitor, full-screen music hides the Dock, the record player and sticky notes only on the monitor it is on.
+- **Fixed:** Smart Notch could stop responding on a slow or busy PC while it checked startup, FPS or clock settings.
+- **Improved:** play, pause and skip respond sooner on slow PCs, because Smart Notch no longer starts a helper program for each press.
+- **Improved:** in Buy Pro, paying with Microsoft Store now has its own clear box with prices and buttons.
+
 ## 7.5.7 — released
 
 - **New:** right-click any app or file in the Dock's Start or search, or an app on the Dock: run as administrator, open file location, copy path, uninstall and more.

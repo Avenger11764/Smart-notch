@@ -1,13 +1,9 @@
 {
-  "version": "7.5.7",
+  "version": "7.5.8",
   "changelog": [
-    "New: right-click any app or file in the Dock's Start or search, or an app on the Dock: run as administrator, open file location, copy path, uninstall and more.",
-    "New: set the volume of each app from the Dock's Control Center. Press the sliders button next to Volume. Free for everyone.",
-    "New: lyrics on the record player. Take the record out of the Dock, point at it and press the microphone button.",
-    "New: the Windows key now opens Smart Notch Start while the Dock is on. Prefer Windows Start? Choose it in Settings > Dock.",
-    "New: back up your settings to a file and restore them, in Settings > About.",
-    "The Dock's panels open without a stutter the first time, and Smart Notch uses less memory and processor time at rest.",
-    "Fixed: the area around a hidden Dock no longer blocks clicks, and freezes when Windows Explorer hangs are gone.",
-    "The Pro volume mixer in the notch now shows the app that is playing first."
+    "Fixed: with more than one monitor, full-screen music hides the Dock, the record player and sticky notes only on the monitor it is on.",
+    "Fixed: Smart Notch could stop responding on a slow or busy PC while it checked startup, FPS or clock settings.",
+    "Play, pause and skip respond sooner on slow PCs, because Smart Notch no longer starts a helper program for each press.",
+    "Buy Pro: paying with Microsoft Store now has its own clear box with prices and buttons."
   ]
 }

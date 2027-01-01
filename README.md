@@ -8,7 +8,7 @@ A Dynamic Island–style notch for Windows: music with synced lyrics, system sta
 
 This is the public product and support repository. The application source is maintained privately. You don't need GitHub or developer tools to install the app.
 
-**Latest: 7.5.7 — live in Microsoft Store.** A right-click menu for apps and files in the Dock, volume for each app, lyrics on the record player, and settings backup. See [CHANGELOG.md](CHANGELOG.md) for details.
+**Latest: 7.5.8 — live in Microsoft Store.** 7.5.8 keeps the Dock on your other monitors while full-screen music is open, fixes a freeze on slow or busy PCs, and makes paying with Microsoft Store easier to find. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 **Community:** join the [Smart Notch Discord](https://discord.gg/hsAYVpVeas) to get updates first, see what's coming next, report bugs and suggest features.
 

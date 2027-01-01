@@ -1,13 +1,13 @@
 {
-  "version": "7.5.6",
+  "version": "7.5.7",
   "changelog": [
-    "New: a Start panel made for the Dock, with your pinned apps, search and power buttons. Choose Smart Notch Start in Settings > Dock.",
-    "New: Notes in the Dock. Type on paper with a typewriter under a small lamp, and it saves as you write. One note is free, more come with Pro Plus.",
-    "New: tear a note off and keep it on your desktop as a sticky note. A deleted note is crumpled up and goes to the Recycle Bin.",
-    "New: choose the icon and colour of the Dock's Start button, or use your own logo with Pro Plus.",
-    "New: when more than one app plays music or video, click the cover in the notch to switch between them.",
-    "New in Settings: keep the notch and the Dock on screen over full-screen apps, and a shortcut for the Dock's search.",
-    "Fixed: Start, search and screenshots no longer hide the Dock, Discord and web apps show one icon, and moving the Dock to the notch's edge takes one click.",
-    "Fixed: the notch opens again after it reloads, question cards fit on a side notch, and Windows can reopen Smart Notch after a freeze."
+    "New: right-click any app or file in the Dock's Start or search, or an app on the Dock: run as administrator, open file location, copy path, uninstall and more.",
+    "New: set the volume of each app from the Dock's Control Center. Press the sliders button next to Volume. Free for everyone.",
+    "New: lyrics on the record player. Take the record out of the Dock, point at it and press the microphone button.",
+    "New: the Windows key now opens Smart Notch Start while the Dock is on. Prefer Windows Start? Choose it in Settings > Dock.",
+    "New: back up your settings to a file and restore them, in Settings > About.",
+    "The Dock's panels open without a stutter the first time, and Smart Notch uses less memory and processor time at rest.",
+    "Fixed: the area around a hidden Dock no longer blocks clicks, and freezes when Windows Explorer hangs are gone.",
+    "The Pro volume mixer in the notch now shows the app that is playing first."
   ]
 }

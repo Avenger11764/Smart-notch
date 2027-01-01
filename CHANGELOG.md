@@ -1,5 +1,16 @@
 # Release notes
 
+## 7.5.7 — released
+
+- **New:** right-click any app or file in the Dock's Start or search, or an app on the Dock: run as administrator, open file location, copy path, uninstall and more.
+- **New:** set the volume of each app from the Dock's Control Center. Press the sliders button next to Volume. Free for everyone.
+- **New:** lyrics on the record player. Take the record out of the Dock, point at it and press the microphone button.
+- **New:** the Windows key now opens Smart Notch Start while the Dock is on. Prefer Windows Start? Choose it in Settings > Dock.
+- **New:** back up your settings to a file and restore them, in Settings > About.
+- **Improved:** the Dock's panels open without a stutter the first time, and Smart Notch uses less memory and processor time at rest.
+- **Fixed:** the area around a hidden Dock no longer blocks clicks, and freezes when Windows Explorer hangs are gone.
+- **Improved:** the Pro volume mixer in the notch now shows the app that is playing first.
+
 ## 7.5.6 — released
 
 - **New:** a Start panel made for the Dock, with your pinned apps, search and power buttons. Choose Smart Notch Start in Settings > Dock.
